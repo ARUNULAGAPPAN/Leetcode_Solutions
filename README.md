@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [0782-jewels-and-stones](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0782-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0791-custom-sort-string/) | Medium |
+| [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0796-rotate-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0796-rotate-string/) | Easy |
 | [0812-rotate-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0812-rotate-string) |
 | [0822-unique-morse-code-words](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0822-unique-morse-code-words) |
@@ -584,6 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0777-toeplitz-matrix](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0777-toeplitz-matrix) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
 | [0792-binary-search](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0792-binary-search) |
+| [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
 | [0816-design-hashset](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0817-design-hashmap) |
@@ -1731,6 +1733,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [0782-jewels-and-stones](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0782-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0791-custom-sort-string/) | Medium |
+| [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0816-design-hashset](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0817-design-hashmap) |
 | [0822-unique-morse-code-words](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0822-unique-morse-code-words) |
@@ -2488,6 +2491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0784-insert-into-a-binary-search-tree](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0784-insert-into-a-binary-search-tree) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
 | [0792-binary-search](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0792-binary-search) |
+| [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0799-minimum-distance-between-bst-nodes](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0799-minimum-distance-between-bst-nodes) |
 | [0888-fair-candy-swap](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0888-fair-candy-swap/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
@@ -2674,6 +2678,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0747-min-cost-climbing-stairs](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0747-min-cost-climbing-stairs) |
 | [0788-rotated-digits](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0788-rotated-digits/) | Medium |
+| [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0799-champagne-tower](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0799-champagne-tower) |
 | [0823-binary-trees-with-factors](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0823-binary-trees-with-factors/) | Medium |
 | [0826-soup-servings](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0826-soup-servings) |
@@ -2844,6 +2849,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0769-max-chunks-to-make-sorted](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0786-k-th-smallest-prime-fraction](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
 | [0791-custom-sort-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0791-custom-sort-string/) | Medium |
+| [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0823-binary-trees-with-factors](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0823-binary-trees-with-factors/) | Medium |
 | [0881-boats-to-save-people](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0881-boats-to-save-people/) | Medium |
 | [0888-fair-candy-swap](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0888-fair-candy-swap/) | Easy |
@@ -3326,6 +3332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0472-concatenated-words) |
 | [0692-top-k-frequent-words](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
+| [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/1350-remove-sub-folders-from-the-filesystem) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
