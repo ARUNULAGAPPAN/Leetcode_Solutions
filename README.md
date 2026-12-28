@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2260-divide-a-string-into-groups-of-size-k](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2260-divide-a-string-into-groups-of-size-k) |
 | [2262-total-appeal-of-a-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2287-rearrange-characters-to-make-target-string/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2315-count-asterisks](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2315-count-asterisks/) | Easy |
@@ -2210,6 +2211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2202-sum-of-k-mirror-numbers](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2202-sum-of-k-mirror-numbers) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2244-number-of-laser-beams-in-a-bank) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2288-count-operations-to-obtain-zero](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2288-count-operations-to-obtain-zero) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2324-find-triangular-sum-of-an-array) |
@@ -3343,6 +3345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2229-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2229-maximum-fruits-harvested-after-at-most-k-steps) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [2618-maximize-the-minimum-powered-city](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2618-maximize-the-minimum-powered-city) |
 | [2747-count-zero-request-servers](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
