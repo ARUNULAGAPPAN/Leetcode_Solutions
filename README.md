@@ -606,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0823-binary-trees-with-factors](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0823-binary-trees-with-factors/) | Medium |
 | [0824-number-of-lines-to-write-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0824-number-of-lines-to-write-string) |
 | [0825-friends-of-appropriate-ages](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0825-friends-of-appropriate-ages/) | Medium |
+| [0826-most-profit-assigning-work](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0826-most-profit-assigning-work/) | Medium |
 | [0830-largest-triangle-area](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0830-largest-triangle-area) |
 | [0831-largest-sum-of-averages](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0831-largest-sum-of-averages) |
 | [0835-image-overlap](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0835-image-overlap/) | Medium |
@@ -1189,6 +1190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [0769-max-chunks-to-make-sorted](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
+| [0826-most-profit-assigning-work](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0826-most-profit-assigning-work/) | Medium |
 | [0860-lemonade-change](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0860-lemonade-change/) | Easy |
 | [0881-boats-to-save-people](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0881-boats-to-save-people/) | Medium |
 | [0910-smallest-range-ii](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0910-smallest-range-ii/) | Medium |
@@ -1452,6 +1454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0786-k-th-smallest-prime-fraction](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
 | [0825-friends-of-appropriate-ages](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0825-friends-of-appropriate-ages/) | Medium |
+| [0826-most-profit-assigning-work](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0826-most-profit-assigning-work/) | Medium |
 | [0841-shortest-distance-to-a-character](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0841-shortest-distance-to-a-character) |
 | [0844-backspace-string-compare](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [0861-flipping-an-image](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0861-flipping-an-image) |
@@ -2541,6 +2544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0799-minimum-distance-between-bst-nodes](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0799-minimum-distance-between-bst-nodes) |
 | [0825-friends-of-appropriate-ages](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0825-friends-of-appropriate-ages/) | Medium |
+| [0826-most-profit-assigning-work](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0826-most-profit-assigning-work/) | Medium |
 | [0888-fair-candy-swap](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0888-fair-candy-swap/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0907-koko-eating-bananas](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/0907-koko-eating-bananas) |
@@ -2903,6 +2907,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0823-binary-trees-with-factors](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0823-binary-trees-with-factors/) | Medium |
 | [0825-friends-of-appropriate-ages](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0825-friends-of-appropriate-ages/) | Medium |
+| [0826-most-profit-assigning-work](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0826-most-profit-assigning-work/) | Medium |
 | [0881-boats-to-save-people](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0881-boats-to-save-people/) | Medium |
 | [0888-fair-candy-swap](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0888-fair-candy-swap/) | Easy |
 | [0893-groups-of-special-equivalent-strings](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/0893-groups-of-special-equivalent-strings/) | Medium |
