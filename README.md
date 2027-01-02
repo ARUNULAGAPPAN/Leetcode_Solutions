@@ -933,7 +933,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2625-increment-submatrices-by-one](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2625-increment-submatrices-by-one) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2661-smallest-missing-non-negative-integer-after-operations](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2661-smallest-missing-non-negative-integer-after-operations) |
-| [2670-find-the-distinct-difference-array](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2670-find-the-distinct-difference-array/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2714-left-and-right-sum-differences](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2714-left-and-right-sum-differences) |
 | [2720-minimize-the-maximum-difference-of-pairs](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2720-minimize-the-maximum-difference-of-pairs) |
@@ -1915,7 +1914,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2615-sum-of-distances](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2615-sum-of-distances/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2661-smallest-missing-non-negative-integer-after-operations](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/master/2661-smallest-missing-non-negative-integer-after-operations) |
-| [2670-find-the-distinct-difference-array](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2670-find-the-distinct-difference-array/) | Easy |
 | [2716-minimize-string-length](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2716-minimize-string-length/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/ARUNULAGAPPAN/Leetcode_Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
